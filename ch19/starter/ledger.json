@@ -1,0 +1,5 @@
+[
+  {"account":"A","invoice":"R1","currency":"USD","face":12000,"paid":3000,"credit":9000,"refunded":1000,"version":8,"expires":13},
+  {"account":"A","invoice":"R2","currency":"USD","face":12000,"paid":3000,"credit":8000,"refunded":0,"version":5,"expires":13},
+  {"account":"B","invoice":"R3","currency":"USD","face":12000,"paid":12000,"credit":0,"refunded":0,"version":3,"expires":13}
+]

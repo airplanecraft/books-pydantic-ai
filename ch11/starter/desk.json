@@ -1,0 +1,5 @@
+{
+  "terms": {"posted": "entered in the ledger"},
+  "records": {"blue": {"I7": "receipt available"}},
+  "roles": {"Ada": "billing", "Bo": "guide"}
+}

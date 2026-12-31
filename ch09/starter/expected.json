@@ -1,0 +1,9 @@
+[
+ ["all credit", {"paid":0,"credit":12000,"refunded":0}, 1,"zero_balance"],
+ ["exact", {},2000,"eligible_for_review"],
+ ["one above", {},2001,"over_limit"],
+ ["one below", {},1999,"eligible_for_review"],
+ ["partial", {"credit":8000,"refunded":0},2000,"manual_review"],
+ ["changed split", {"paid":4000,"credit":8000,"refunded":0},4000,"eligible_for_review"],
+ ["fully paid", {"paid":12000,"credit":0,"refunded":0},12001,"over_limit"]
+]

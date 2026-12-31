@@ -1,0 +1,8 @@
+{
+  "run": "D14",
+  "text": "Move delivery to next Wednesday.",
+  "warehouse": "WEST",
+  "confirmation": {"version": 3, "warehouse": "WEST", "date": "2024-01-03"},
+  "proposal": {"warehouse": "WEST", "date": "2024-01-03"},
+  "observed_at": "2023-12-31T23:30:00Z"
+}

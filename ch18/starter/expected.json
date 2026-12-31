@@ -1,0 +1,1 @@
+{"healthy":["UNSET",false,false,"lookup_ok"],"outage":["ERROR",false,false,"lookup_unavailable"],"marked_exception":["ERROR",false,false,"lookup_unavailable"],"diagnostic_listener":["ERROR",false,true,"lookup_unavailable"]}

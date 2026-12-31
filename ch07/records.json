@@ -1,0 +1,1 @@
+{"session":{"account":"blue"},"confirmation":{"invoice":"I7","requested_cents":4000},"records":[{"account":"blue","invoice":"I7","available_cents":4000},{"account":"red","invoice":"I9","available_cents":7200}]}

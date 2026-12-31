@@ -1,0 +1,5 @@
+{
+  "over": {"requested": 21, "available": 20},
+  "inside": {"requested": 19, "available": 20},
+  "equal": {"requested": 20, "available": 20}
+}

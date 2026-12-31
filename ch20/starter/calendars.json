@@ -1,0 +1,10 @@
+{
+  "spring-a": {
+    "WEST": {"open": ["2024-01-03"], "valid_until": "2024-01-01T00:00:00Z"},
+    "EAST": {"open": ["2024-01-10"], "valid_until": "2024-01-01T00:00:00Z"}
+  },
+  "spring-b": {
+    "WEST": {"open": [], "valid_until": "2024-01-01T00:00:00Z"},
+    "EAST": {"open": ["2024-01-10"], "valid_until": "2024-01-01T00:00:00Z"}
+  }
+}

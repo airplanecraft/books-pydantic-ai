@@ -1,0 +1,5 @@
+[project]
+name = "pydantic-ai-step-by-step"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+dependencies = ["pydantic-ai-slim[mcp]==2.85.0", "pydantic==2.14.4", "pydantic-evals==2.85.0", "logfire==6.3.0", "mcp==2.4.1", "fastmcp-slim==4.2.12"]
