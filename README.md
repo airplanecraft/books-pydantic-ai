@@ -1,6 +1,6 @@
 # Pydantic AI, Step by Step
 
-Choose **Code → Download ZIP** on [GitHub](https://github.com/airplanecraft/books-pydantic-ai) and extract the archive, or clone this repository. The book calls the project folder `billing-lab`. If you already extracted `billing-lab.zip`, you have the same files. Open a terminal in the directory containing this file. Follow Section 1.2 for installation and the [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/) if needed.
+Choose **Code → Download ZIP** on [GitHub](https://github.com/airplanecraft/books-pydantic-ai) and extract the archive, or clone this repository. The book calls the project folder `billing-lab`. For earlier downloads of `billing-lab.zip`, see [corrections](ERRATA.md) for the Chapter 20 update. Open a terminal in the directory containing this file. Follow Section 1.2 for installation and the [uv installation guide](https://docs.astral.sh/uv/getting-started/installation/) if needed.
 
 ```sh
 uv --version

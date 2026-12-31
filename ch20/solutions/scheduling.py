@@ -25,7 +25,9 @@ def assess(request, dates, calendar):
         return report
     report["confirmation_version"] = confirmed["version"]
     day = next_wednesday(dates, warehouse)
-    if (not day or request["observed_at"] != dates["instant"]
+    observed = datetime.fromisoformat(request["observed_at"])
+    instant = datetime.fromisoformat(dates["instant"])
+    if (not day or observed.tzinfo is None or observed != instant
             or confirmed["warehouse"] != warehouse or confirmed["date"] != day):
         return dict(report, reason="confirmation_mismatch")
     if warehouse != request["proposal"]["warehouse"] or day != request["proposal"]["date"]:
@@ -35,7 +37,7 @@ def assess(request, dates, calendar):
     if row is None:
         return dict(report, disposition="unavailable", reason="no_scoped_row")
     report["evidence_version"] = calendar.edition
-    if datetime.fromisoformat(request["observed_at"]) >= datetime.fromisoformat(row["valid_until"]):
+    if observed >= datetime.fromisoformat(row["valid_until"]):
         return dict(report, disposition="unavailable", reason="expired")
     if day not in row["open"]:
         return dict(report, disposition="manual_review", reason="closed")
